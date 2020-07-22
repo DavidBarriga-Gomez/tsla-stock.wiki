@@ -5,7 +5,7 @@
  ``` virtualenv --python=python3 venv```
 4. activate your virtual environment
 ``` venv source/bin/activate```
-### NOTE: you need to have your virtial env active to run code. but to deactivate it ...
+### NOTE: you need to have your virtual env active to run code. but to deactivate it ...
 run
 ``` deactivate ```
 
