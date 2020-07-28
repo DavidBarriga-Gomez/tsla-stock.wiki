@@ -1,1 +1,1 @@
-Notes
+numpy: python library that lets you interact with multiple arrays. An example is multiplication. 
